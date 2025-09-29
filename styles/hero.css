@@ -224,3 +224,56 @@ section.hero {
         transform: translateY(-15rem);
     }
 }
+
+
+@media (width <= 64.25rem) {
+    section.hero {
+        padding: 1rem 1.5rem 3rem 2.5rem;
+        flex-direction: column-reverse;
+        gap: 2rem;
+
+        & .buttons {
+            flex-direction: column;
+            width: fit-content;
+        }
+
+        & h1 div {
+            height: 2.5rem;
+        }
+
+        & > div:nth-child(1) {
+            height: auto;
+            min-height: 0;
+            flex: 0 0 auto;
+        }
+
+        & > div:nth-child(2) {
+            width: 100%;
+            max-width: 30.5rem;
+
+            aspect-ratio: 1 / 1;
+            flex: 0 0 auto;
+            position: relative;
+        }
+
+        & > div:nth-child(2) img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            object-fit: contain;
+        }
+
+        & img[src*="stars-1"] {
+            width: .5rem;
+            height: .5rem;
+            right: 0;
+            z-index: 0;
+
+            opacity: 0;
+            transform: translateX(400%);
+            animation: slideIn 2s 800ms ease forwards, appear 100ms 800ms forwards;
+        }
+    }
+}

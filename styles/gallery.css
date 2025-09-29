@@ -10,7 +10,6 @@ section.gallery {
 
         & span {
             font: 500 var(--text-sm)/1.5 var(--ff-base);
-            color: white;
         }
     }
 
@@ -38,6 +37,10 @@ section.gallery {
         animation: image-appear linear backwards;
         animation-timeline: view();
         animation-range: 100px 300px;
+
+        & span {
+            color: white;
+        }
 
         &[data-delay] {
             animation-range: 150px 350px;
@@ -111,4 +114,24 @@ section.gallery {
         opacity: 0;
         transform: translateY(100%);
     }
+}
+
+@media (width <= 64.25rem) {
+    section.gallery {
+        & header {
+            width: 100%;
+        }
+
+        & .content {
+            display: flex;
+            flex-direction: column;  
+        }
+
+        & figure {
+            width: 100%;
+            height: fit-content;
+        }
+        
+    }
+    
 }

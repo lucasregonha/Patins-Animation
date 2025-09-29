@@ -46,3 +46,11 @@ a {
     color: inherit;
     text-decoration: none;
 }
+
+
+@media (width <= 64.25rem) {
+    :root {
+        --text-lg: 1.5rem;
+        --text-xl: 2rem;
+    }
+}

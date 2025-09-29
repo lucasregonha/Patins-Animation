@@ -43,3 +43,9 @@ header.top {
         }
     }
 }
+
+@media (width <= 64.25rem) {
+    header {
+        width: 40rem;
+    }
+}
